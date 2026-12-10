@@ -1,5 +1,5 @@
 # SwiftBill PDF Privacy Policy
-n[Українською](uk.html) · [Terms of use](terms.html)
+[Українською](uk.html) · [Terms of use](terms.html)
 
 **Last updated:** December 10, 2026  
 **App:** SwiftBill PDF (`com.swiftbill.pdf`) — offline invoice maker & receipt scanner for Android  
